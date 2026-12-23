@@ -179,6 +179,7 @@ My leetocde solutions
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/gourab2307/leetcode-solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/gourab2307/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/gourab2307/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/gourab2307/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/gourab2307/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/gourab2307/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/gourab2307/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -283,6 +284,7 @@ My leetocde solutions
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gourab2307/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gourab2307/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gourab2307/leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/gourab2307/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/gourab2307/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/gourab2307/leetcode-solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gourab2307/leetcode-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -314,6 +316,7 @@ My leetocde solutions
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/gourab2307/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gourab2307/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gourab2307/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/gourab2307/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/gourab2307/leetcode-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/gourab2307/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/gourab2307/leetcode-solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
