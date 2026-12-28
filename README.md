@@ -173,6 +173,7 @@ My leetocde solutions
 | [3886-sum-of-sortable-integers](https://github.com/gourab2307/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3904-smallest-stable-index-ii](https://github.com/gourab2307/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/gourab2307/leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/gourab2307/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -349,6 +350,7 @@ My leetocde solutions
 | [1872-stone-game-viii](https://github.com/gourab2307/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [2256-minimum-average-difference](https://github.com/gourab2307/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3904-smallest-stable-index-ii](https://github.com/gourab2307/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/gourab2307/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Zero-Sum Game
 |  |
 | ------- |
